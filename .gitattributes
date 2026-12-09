@@ -1,0 +1,9 @@
+# Fins de ligne normalisées automatiquement
+* text=auto
+
+# Scripts exécutés sur Linux : toujours LF
+*.sh   text eol=lf
+gradlew text eol=lf
+
+# Scripts Windows : toujours CRLF
+*.bat  text eol=crlf
